@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Time Spent Launcher</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0e0e0e;
+      --surface: #161616;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --muted: #777;
+      --accent: #b8f5a0;
+      --accent2: #a0d4f5;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+      padding: 2rem 1.25rem 6rem;
+    }
+
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 3rem 0 2.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 3rem;
+    }
+
+    .app-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-family: 'DM Mono', monospace;
+      font-size: clamp(1.6rem, 4vw, 2.2rem);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .meta {
+      margin-top: 1rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-family: 'DM Mono', monospace;
+    }
+
+    section {
+      margin-bottom: 2.75rem;
+    }
+
+    h2 {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent2);
+      margin-bottom: 0.9rem;
+      font-weight: 500;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: #ccc;
+      margin-bottom: 0.75rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0.5rem 0 0.75rem;
+    }
+
+    ul li {
+      font-size: 0.95rem;
+      color: #ccc;
+      padding: 0.35rem 0 0.35rem 1.2rem;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--muted);
+      font-family: 'DM Mono', monospace;
+    }
+
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 1rem 1.25rem;
+      margin: 1.25rem 0;
+      border-radius: 2px;
+    }
+
+    .callout p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+
+    .callout strong {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    a {
+      color: var(--accent2);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s;
+    }
+    a:hover { border-color: var(--accent2); }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      font-family: 'DM Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="app-label">Time Spent Launcher</div>
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective date: Mar 26, 2026 &nbsp;·&nbsp; Last updated: Mar 26, 2026</div>
+    </header>
+
+    <section>
+      <h2>Overview</h2>
+      <p>Time Spent Launcher is a mindful phone launcher designed to help you build a healthier relationship with your device. This policy explains what data the app accesses, how it is used, and your rights as a user.</p>
+      <div class="callout">
+        <p><strong>Short version:</strong> Time Spent Launcher stores all data locally on your device. We do not collect, transmit, or share any personal information. There are no ads, no analytics, and no third-party SDKs.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Data We Access</h2>
+      <p>To provide its core features, Time Spent Launcher accesses the following on your device:</p>
+      <ul>
+        <li>The list of installed apps on your device (to display your launcher and apply usage goals)</li>
+        <li>App usage statistics (to support Reduce and Redirect goal modes)</li>
+        <li>Your goal settings and preferences (stored locally via Android DataStore)</li>
+      </ul>
+      <p>All of this information remains on your device at all times and is never transmitted externally.</p>
+    </section>
+
+    <section>
+      <h2>Data We Do Not Collect</h2>
+      <ul>
+        <li>No names, email addresses, or account information</li>
+        <li>No location data</li>
+        <li>No device identifiers</li>
+        <li>No behavioral analytics or usage telemetry sent to any server</li>
+        <li>No camera, microphone, or contacts access</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Third-Party Services</h2>
+      <p>Time Spent Launcher does not integrate any third-party SDKs, advertising networks, analytics services, or crash reporting tools. No data is shared with any third party.</p>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>Time Spent Launcher is designed for general audiences including users under the age of 13. We take children's privacy seriously and comply with the Children's Online Privacy Protection Act (COPPA) and Google Play's Families Policy.</p>
+      <ul>
+        <li>We do not knowingly collect any personal information from children or any users</li>
+        <li>No account creation is required</li>
+        <li>No data ever leaves the device</li>
+        <li>There are no in-app purchases, ads, or links to external websites accessible to children</li>
+      </ul>
+      <p>If you are a parent or guardian with questions or concerns about your child's use of Time Spent Launcher, please contact us at the address below.</p>
+    </section>
+
+    <section>
+      <h2>Data Retention & Deletion</h2>
+      <p>All app data (goals, preferences, usage history) is stored locally on your device using Android DataStore. You can delete all app data at any time by uninstalling Time Spent Launcher or clearing app data via your device's Settings → Apps menu.</p>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>If we update this privacy policy, we will revise the "Last updated" date above and note the changes in the app's release notes. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>If you have questions about this privacy policy or how Time Spent Launcher handles data, please reach out:</p>
+      <p>Email: <a href="mailto:developerkevin6@gmail.com">developerkevin6@gmail.com</a></p>
+    </section>
+
+    <footer>
+      Time Spent Launcher &nbsp;·&nbsp; Privacy Policy &nbsp;·&nbsp; All data stored locally on-device
+    </footer>
+  </div>
+</body>
+</html>
